@@ -29,14 +29,16 @@
 
 ## Quick Start
 
-1. **Activate virtual environment & install dependencies** (already created in `.venv`):
+1. **Create and activate a virtual environment**:
    ```powershell
+   py -3 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
-2. *(Optional)* Copy `.env.example` to `.env` and add `GEMINI_API_KEY` or `OPENAI_API_KEY`.
-3. **Run the server**:
+2. *(Optional)* Copy `.env.example` to `.env` and add `GEMINI_API_KEY` or `OPENAI_API_KEY`. Without keys, the app uses local grounded generation.
+3. **Run the server** (defaults to `http://127.0.0.1:8000`):
    ```powershell
-   .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+   .\.venv\Scripts\python.exe -m app
    ```
 4. Open **http://127.0.0.1:8000** in your browser (or Swagger docs at **http://127.0.0.1:8000/docs**).
 
@@ -45,3 +47,16 @@
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
+
+## Deploy with Docker
+
+The included Dockerfile builds a production container, binds to `0.0.0.0`, honors the hosting platform's `PORT` environment variable, and includes a health check at `/api/health`.
+
+```powershell
+docker build -t ip-sakti-sahayak .
+docker run --rm -p 8000:8000 ip-sakti-sahayak
+```
+
+For a Docker-compatible hosting provider, configure the service to build from this repository's Dockerfile and use its assigned `PORT` (if applicable). Add optional LLM API keys as environment variables in the provider dashboard; do not commit `.env` or secrets. The app works without external keys using local grounded generation.
+
+Custom documents added through the ingestion API are held in memory and are not persisted across restarts or shared between replicas. Use a single replica unless persistent/shared document storage is added.

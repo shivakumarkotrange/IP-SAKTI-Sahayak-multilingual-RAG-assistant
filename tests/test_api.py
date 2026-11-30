@@ -2,9 +2,17 @@
 
 from fastapi.testclient import TestClient
 
+from app.config import Settings
 from app.main import app
 
 client = TestClient(app)
+
+
+def test_platform_port_overrides_application_port(monkeypatch):
+    monkeypatch.setenv("SAHAYAK_PORT", "8000")
+    monkeypatch.setenv("PORT", "8080")
+
+    assert Settings().port == 8080
 
 
 def test_frontend_pages_served():

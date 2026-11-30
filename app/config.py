@@ -69,7 +69,11 @@ class Settings:
         default_factory=lambda: float(os.getenv("SAHAYAK_MIN_RELEVANCE", "0.14"))
     )
     host: str = field(default_factory=lambda: os.getenv("SAHAYAK_HOST", "127.0.0.1"))
-    port: int = field(default_factory=lambda: int(os.getenv("SAHAYAK_PORT", "8000")))
+    port: int = field(
+        default_factory=lambda: int(
+            os.getenv("PORT", os.getenv("SAHAYAK_PORT", "8000"))
+        )
+    )
 
     def active_provider(self, override_provider: str | None = None) -> str:
         """Resolve which generation backend will be used."""
