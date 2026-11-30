@@ -1,0 +1,42 @@
+{
+  "doc_id": "india_biodiversity_nba",
+  "title": "Biological Diversity Act, 2002 (as amended by Amendment Act, 2023) & NBA ABS Rules",
+  "title_hi": "जैव विविधता अधिनियम, 2002 (संशोधन अधिनियम, 2023 सहित) एवं NBA लाभ-साझाकरण नियम",
+  "jurisdiction": "India",
+  "regime": "Biodiversity & Access-Benefit Sharing (ABS)",
+  "authority": "National Biodiversity Authority (NBA) & State Biodiversity Boards (SBBs)",
+  "effective_year": "2002 (Amended 2023; ABS Guidelines 2014)",
+  "source_url": "https://nbaindia.org/",
+  "clauses": [
+    {
+      "clause_id": "bda_sec_3_and_6",
+      "section_ref": "Section 3 & Section 6 (Biological Diversity Act, 2002)",
+      "heading": "NBA Prior Approval for Foreign Entities and for Any IPR Application",
+      "heading_hi": "धारा 3 एवं धारा 6: विदेशी संस्थाओं व किसी भी IPR आवेदन हेतु NBA की पूर्व स्वीकृति",
+      "text": "Under Section 3 of the Biological Diversity Act, 2002, foreign nationals, non-resident Indians, or body corporates incorporated outside India or having non-Indian participation in share capital or management must obtain prior approval from the National Biodiversity Authority (NBA) before obtaining any biological resource occurring in India or knowledge associated thereto for research, commercial utilization, or bio-survey. Under Section 6(1), NO person (whether Indian or foreign) shall apply for any Intellectual Property Right (patent or other IPR) in or outside India for any invention based on any research or information on a biological resource obtained from India without obtaining the prior approval of the NBA (Form III). Per the proviso to Section 6(1), permission for a patent may be obtained after making the application for the patent but before the sealing/grant of the patent.",
+      "text_hi": "जैव विविधता अधिनियम, 2002 की धारा 3 के तहत विदेशी नागरिकों, अनिवासी भारतीयों या विदेशी भागीदारी वाली कंपनियों को भारत में पाए जाने वाले किसी भी जैविक संसाधन या उससे जुड़े ज्ञान को अनुसंधान या व्यावसायिक उपयोग के लिए प्राप्त करने से पहले राष्ट्रीय जैव विविधता प्राधिकरण (NBA) की पूर्व स्वीकृति लेनी होती है। धारा 6(1) के अनुसार, भारत से प्राप्त जैविक संसाधन पर आधारित किसी भी आविष्कार के लिए भारत या विदेश में कोई भी IPR (जैसे पेटेंट) आवेदन करने हेतु NBA की पूर्व अनुमति (Form III) आवश्यक है (पेटेंट के मामले में आवेदन के बाद लेकिन ग्रांट/सीलिंग से पहले स्वीकृति ली जा सकती है)।",
+      "keywords": ["nba", "national biodiversity authority", "section 6", "section 3", "form iii", "ipr approval", "biological resource", "abs", "एनबीए", "जैव विविधता अधिनियम", "धारा 6", "पूर्व अनुमति", "फॉर्म 3"],
+      "ayurvedic_relevance": "Applies directly whenever an Ayurvedic company or researcher files a patent using Indian medicinal herbs."
+    },
+    {
+      "clause_id": "bda_sec_7_and_2023_amendment",
+      "section_ref": "Section 7 & Biological Diversity (Amendment) Act, 2023",
+      "heading": "SBB Intimation for Indian Entities & 2023 Exemptions for Codified TK / AYUSH Practitioners",
+      "heading_hi": "धारा 7 एवं 2023 संशोधन: भारतीय संस्थाओं हेतु SBB सूचना और आयुष चिकित्सकों/संहिताबद्ध ज्ञान को छूट",
+      "text": "Under Section 7, Indian citizens and wholly Indian-owned/controlled companies must give prior intimation to the concerned State Biodiversity Board (SBB) before accessing biological resources for commercial utilization. The Biological Diversity (Amendment) Act, 2023 (notified in August 2023, brought into force via notification) introduced key relaxations for the AYUSH sector: registered AYUSH practitioners practicing indigenous medicine for sustenance/livelihood and access to codified traditional knowledge (as specified under the amended provisions) are exempted from prior SBB intimation requirements for accessing biological resources for certain traditional uses, and cultivated medicinal plants are treated distinctly from wild-harvested resources subject to rules. However, Section 6 IPR approval and benefit-sharing obligations apply when commercializing or seeking IP rights on non-exempt inventions/products, and compliance must be verified against current NBA/MoEFCC notifications.",
+      "text_hi": "धारा 7 के अंतर्गत भारतीय नागरिकों और पूर्णतः भारतीय स्वामित्व वाली कंपनियों को व्यावसायिक उपयोग हेतु जैविक संसाधन प्राप्त करने से पहले संबंधित राज्य जैव विविधता बोर्ड (SBB) को पूर्व सूचना देनी होती है। जैव विविधता (संशोधन) अधिनियम, 2023 ने आयुष क्षेत्र को प्रमुख राहत दी: स्वदेशी चिकित्सा करने वाले पंजीकृत आयुष चिकित्सकों और संहिताबद्ध पारंपरिक ज्ञान (codified traditional knowledge) से जुड़े कुछ उपयोगों को SBB पूर्व-सूचना से छूट दी गई है, तथा कृषि से उगाए गए औषधीय पौधों के लिए नियम सरल किए गए हैं। हालांकि पेटेंट/IPR के लिए धारा 6 और लाभ-साझाकरण प्रावधानों का सत्यापन आवश्यक रहता है।",
+      "keywords": ["section 7", "sbb", "state biodiversity board", "2023 amendment", "codified traditional knowledge", "ayush practitioners", "cultivated medicinal plants", "धारा 7", "राज्य जैव विविधता बोर्ड", "2023 संशोधन", "आयुष चिकित्सक"],
+      "ayurvedic_relevance": "Crucial distinction between wild-harvested vs cultivated herbs and 2023 AYUSH compliance easing."
+    },
+    {
+      "clause_id": "bda_abs_forms_penalties",
+      "section_ref": "NBA ABS Guidelines, 2014 & Penal/Adjudication Provisions",
+      "heading": "NBA Application Forms (Form I–IV), Benefit Sharing & Decriminalization (2023)",
+      "heading_hi": "NBA आवेदन प्रपत्र (Form I–IV), लाभ-साझाकरण (ABS) एवं दंड प्रावधान",
+      "text": "Under the NBA Access and Benefit Sharing (ABS) Guidelines, 2014: Form I is for access to biological resources/associated knowledge by Section 3 entities; Form II is for transfer of research results; Form III is for seeking IPR approval under Section 6; and Form IV is for third-party transfer of accessed resources/knowledge. Benefit sharing may be monetary (percentage of purchase price or annual gross ex-factory sales, typically tiered by turnover) or non-monetary (technology transfer, joint R&D, local community capacity building). Under the 2023 Amendment Act, criminal imprisonment penalties under Section 55 were replaced with civil monetary penalties adjudicated by designated government officers (ranging from ₹1 lakh to ₹50 lakh, and higher for continuing contraventions).",
+      "text_hi": "NBA के ABS दिशानिर्देश, 2014 के तहत Form I जैविक संसाधन तक पहुंच, Form II शोध परिणामों के हस्तांतरण, Form III धारा 6 के अंतर्गत IPR स्वीकृति और Form IV तृतीय-पक्ष हस्तांतरण के लिए है। लाभ-साझाकरण मौद्रिक (बिक्री या खरीद मूल्य का प्रतिशत) या गैर-मौद्रिक हो सकता है। 2023 संशोधन अधिनियम द्वारा धारा 55 के तहत कारावास के स्थान पर ₹1 लाख से ₹50 लाख (और निरंतर उल्लंघन पर अधिक) के सिविल मौद्रिक दंड का प्रावधान किया गया है।",
+      "keywords": ["form i", "form ii", "form iii", "form iv", "abs guidelines", "benefit sharing", "penalty", "decriminalization", "लाभ साझाकरण", "फॉर्म 3", "दंड"],
+      "ayurvedic_relevance": "Operational checklist for forms, ABS percentages, and non-compliance penalties."
+    }
+  ]
+}

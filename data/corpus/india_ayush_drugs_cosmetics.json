@@ -1,0 +1,52 @@
+{
+  "doc_id": "india_ayush_drugs_cosmetics",
+  "title": "Drugs and Cosmetics Act, 1940, Rules 1945 (Chapter IVA) & Ministry of AYUSH / FSSAI Regulations",
+  "title_hi": "औषधि एवं प्रसाधन सामग्री अधिनियम, 1940, नियम 1945 (अध्याय IVA) एवं आयुष / FSSAI विनियम",
+  "jurisdiction": "India",
+  "regime": "Ayurveda Drug Manufacturing, Licensing & Labelling",
+  "authority": "Ministry of AYUSH, State Licensing Authorities (SLAs), CDSCO, & FSSAI",
+  "effective_year": "1940 / 1945 (Chapter IVA, Rule 158-B, Schedule T, Ayurveda Aahara 2022)",
+  "source_url": "https://ayush.gov.in/",
+  "clauses": [
+    {
+      "clause_id": "dca_sec_3a_vs_3h",
+      "section_ref": "Section 3(a) & Section 3(h), Drugs and Cosmetics Act, 1940",
+      "heading": "Classical Ayurvedic Medicines vs Patent or Proprietary (P&P) Ayurvedic Medicines",
+      "heading_hi": "धारा 3(a) बनाम धारा 3(h): शास्त्रीय (Classical) बनाम पेटेंट एवं स्वामित्व (P&P) आयुर्वेदिक औषधियां",
+      "text": "Section 3(a) of the Drugs and Cosmetics Act, 1940 defines Classical Ayurvedic, Siddha, or Unani (ASU) drugs as medicines manufactured exclusively in accordance with the formulae described in the authoritative books specified in the First Schedule to the Act (such as Charaka Samhita, Sushruta Samhita, Ashtanga Hridaya, Sharngadhara Samhita, Bhavaprakasha, and the Ayurvedic Formulary of India). In contrast, Section 3(h) defines Patent or Proprietary (P&P) Ayurvedic medicines as formulations containing only such ingredients mentioned in the formulae described in the First Schedule authoritative books, but prepared in novel combinations, ratios, or dosage forms not verbatim in those texts. Both categories require a manufacturing license from the State Licensing Authority (SLA) under Chapter IVA.",
+      "text_hi": "औषधि एवं प्रसाधन सामग्री अधिनियम, 1940 की धारा 3(a) के अनुसार 'शास्त्रीय आयुर्वेदिक औषधि' वह है जो अधिनियम की प्रथम अनुसूची (First Schedule) में सूचीबद्ध प्रामाणिक ग्रंथों (जैसे चरक संहिता, सुश्रुत संहिता, आयुर्वेदिक फॉर्मूलरी ऑफ इंडिया) में वर्णित सूत्रों के अनुसार पूर्णतः निर्मित हो। वहीं धारा 3(h) के तहत 'पेटेंट या प्रोप्राइटरी (P&P) आयुर्वेदिक औषधि' में प्रथम अनुसूची के ग्रंथों में वर्णित घटक ही होते हैं, लेकिन उनका संयोजन या अनुपात शास्त्रीय ग्रंथों से भिन्न होता है। दोनों के लिए राज्य लाइसेंसिंग प्राधिकरण (SLA) से लाइसेंस अनिवार्य है।",
+      "keywords": ["section 3(a)", "section 3(h)", "classical ayurvedic", "patent or proprietary", "first schedule", "sla", "chapter iva", "धारा 3(a)", "धारा 3(h)", "शास्त्रीय औषधि", "प्रोप्राइटरी औषधि", "लाइसेंस"],
+      "ayurvedic_relevance": "Foundational legal classification determining licensing requirements, clinical evidence, and branding."
+    },
+    {
+      "clause_id": "dca_rule_158b_safety_efficacy",
+      "section_ref": "Rule 158(B) & Schedule T (Rule 157), Drugs and Cosmetics Rules, 1945",
+      "heading": "Licensing Evidence under Rule 158(B) & Mandatory GMP under Schedule T",
+      "heading_hi": "नियम 158(B) के तहत सुरक्षा/प्रभावशीलता प्रमाण एवं अनुसूची T (GMP) अनुपालन",
+      "text": "Under Rule 158(B) of the Drugs and Cosmetics Rules, 1945, licensing requirements differ by category: Classical ASU formulations manufactured strictly per First Schedule texts do not require fresh proof of safety and efficacy. Patent or Proprietary (P&P) ASU formulations using aqueous extracts or classical ingredients require textual rationale and safety/efficacy evidence as specified in Rule 158(B) (with stricter preclinical/clinical requirements for hydro-alcoholic extracts or novel indications). Additionally, under Rule 157 and Schedule T, every ASU manufacturing unit must comply with Good Manufacturing Practices (GMP), covering hygienic premises, raw herb authentication, standard operating procedures (SOPs), batch manufacturing records, and quality testing.",
+      "text_hi": "औषधि एवं प्रसाधन सामग्री नियम, 1945 के नियम 158(B) के अंतर्गत प्रथम अनुसूची के ग्रंथों के अनुरूप निर्मित शास्त्रीय औषधियों के लिए नए सुरक्षा व प्रभावशीलता परीक्षण की आवश्यकता नहीं होती, जबकि P&P औषधियों (विशेषकर हाइड्रो-अल्कोहलिक अर्क या नए संकेतों वाली दवाओं) के लिए नियम 158(B) के अनुसार सुरक्षा व प्रभावशीलता साक्ष्य आवश्यक हैं। साथ ही नियम 157 और अनुसूची T (Schedule T) के तहत सभी आयुर्वेदिक निर्माताओं के लिए GMP (उत्तम विनिर्माण प्रथाएं) का पालन अनिवार्य है।",
+      "keywords": ["rule 158(b)", "schedule t", "gmp", "good manufacturing practices", "safety and efficacy", "hydro-alcoholic extract", "नियम 158(b)", "अनुसूची t", "जीएमपी", "सुरक्षा एवं प्रभावशीलता"],
+      "ayurvedic_relevance": "Explains exactly when clinical/safety trials are triggered and what GMP standards apply to factories."
+    },
+    {
+      "clause_id": "dca_rule_161_labelling_schedule_e1",
+      "section_ref": "Rule 161 & Schedule E(1), Drugs and Cosmetics Rules, 1945",
+      "heading": "Labelling Rules, Ingredient Disclosure & Poisonous Substances Caution",
+      "heading_hi": "नियम 161 (लेबलिंग नियम) एवं अनुसूची E(1) विषाक्त द्रव्य चेतावनी",
+      "text": "Rule 161 mandates strict labelling for every Ayurvedic, Siddha, or Unani drug container: (a) true list of all ingredients with their Sanskrit/botanical names and quantities; (b) manufacturing license number, batch number, date of manufacture, and date of expiry; (c) net weight/volume and manufacturer name/address; (d) clear display of 'Ayurvedic Medicine' (and 'Proprietary' if under Sec 3(h)). If the formulation contains any Schedule E(1) poisonous substance (such as Vatsanabha/Aconite, Kupilu/Nux vomica, Bhallataka, or purified heavy metals/minerals), the label must conspicuously carry the statutory caution 'Caution: To be taken under medical supervision' in both English and Hindi/regional warning as prescribed.",
+      "text_hi": "नियम 161 के अनुसार प्रत्येक आयुर्वेदिक औषधि के लेबल पर सभी घटकों की वास्तविक सूची (संस्कृत व वानस्पतिक नाम एवं मात्रा सहित), निर्माण लाइसेंस संख्या, बैच संख्या, निर्माण व समाप्ति तिथि तथा 'आयुर्वेदिक औषधि' स्पष्ट रूप से अंकित होना चाहिए। यदि औषधि में अनुसूची E(1) के अंतर्गत सूचीबद्ध कोई विषाक्त द्रव्य (जैसे वत्सनाभ, कुपिलु, भल्लातक) शामिल है, तो 'सावधानी: चिकित्सक की देखरेख में ही सेवन करें' चेतावनी अनिवार्य है।",
+      "keywords": ["rule 161", "labelling", "schedule e(1)", "vatsanabha", "kupilu", "expiry", "caution", "नियम 161", "लेबलिंग", "अनुसूची e(1)", "चेतावनी"],
+      "ayurvedic_relevance": "Essential packaging and compliance checklist before bringing any Ayurvedic product to market."
+    },
+    {
+      "clause_id": "dmr_act_and_ayurveda_aahara",
+      "section_ref": "Drugs & Magic Remedies Act, 1954 & FSSAI Ayurveda Aahara Regulations, 2022",
+      "heading": "Prohibited Disease Claims & Ayurveda Aahara (Food vs Drug Boundary)",
+      "heading_hi": "औषधि एवं चमत्कारिक उपचार अधिनियम, 1954 एवं FSSAI आयुर्वेद आहार विनियम, 2022",
+      "text": "Under the Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954, advertisements of Ayurvedic drugs claiming diagnosis, cure, mitigation, treatment, or prevention of specified scheduled diseases/conditions (such as diabetes, cancer, heart disease, sexual impotence, blindness) are prohibited. Separately, the FSSAI Food Safety and Standards (Ayurveda Aahara) Regulations, 2022 regulate traditional Ayurvedic food products made from classical Schedule A recipes (e.g., Chyawanprash-style dietary items or herbal infusions marketed as food): Ayurveda Aahara products must be licensed by FSSAI, carry the Ayurveda Aahara logo, and MUST NOT claim to diagnose, treat, cure, or prevent any disease (which would classify them as drugs under the Drugs and Cosmetics Act).",
+      "text_hi": "औषधि एवं चमत्कारिक उपचार (आपत्तिजनक विज्ञापन) अधिनियम, 1954 के तहत आयुर्वेदिक दवाओं के विज्ञापनों में मधुमेह, कैंसर या अनुसूचित रोगों के पूर्ण इलाज जैसे भ्रामक दावे करना प्रतिबंधित है। वहीं FSSAI के 'आयुर्वेद आहार विनियम, 2022' के अंतर्गत शास्त्रीय व्यंजनों पर आधारित खाद्य उत्पादों को FSSAI लाइसेंस के साथ बेचा जा सकता है, लेकिन वे किसी रोग के उपचार या निवारण का दावा नहीं कर सकते; अन्यथा वे औषधि की श्रेणी में आ जाएंगे।",
+      "keywords": ["drugs and magic remedies act", "advertisement", "ayurveda aahara", "fssai", "2022", "food vs drug", "disease claim", "विज्ञापन", "आयुर्वेद आहार", "एफएसएसएआई", "भ्रामक दावा"],
+      "ayurvedic_relevance": "Defines the critical legal boundary between Ayurvedic drugs (AYUSH/SLA) and Ayurvedic foods (FSSAI)."
+    }
+  ]
+}

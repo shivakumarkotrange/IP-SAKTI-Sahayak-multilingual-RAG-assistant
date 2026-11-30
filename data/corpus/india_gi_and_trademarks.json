@@ -1,0 +1,32 @@
+{
+  "doc_id": "india_gi_and_trademarks",
+  "title": "Geographical Indications Act, 1999 & Trade Marks Act, 1999 for Ayurvedic Products",
+  "title_hi": "भौगोलिक संकेतक (GI) अधिनियम, 1999 एवं ट्रेडमार्क अधिनियम, 1999 — आयुर्वेदिक उत्पाद",
+  "jurisdiction": "India",
+  "regime": "Geographical Indications & Trademarks",
+  "authority": "Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)",
+  "effective_year": "1999 (GI Rules 2002; Trade Marks Rules 2017)",
+  "source_url": "https://ipindia.gov.in/",
+  "clauses": [
+    {
+      "clause_id": "gi_act_1999_ayurveda",
+      "section_ref": "Section 2(1)(e) & Section 11, Geographical Indications of Goods Act, 1999",
+      "heading": "Collective Protection of Region-Specific Medicinal Botanicals & Formulations",
+      "heading_hi": "GI अधिनियम धारा 2(1)(e) एवं 11: क्षेत्रीय औषधीय पौधों और उत्पादों का सामूहिक संरक्षण",
+      "text": "Under the Geographical Indications of Goods (Registration and Protection) Act, 1999, a Geographical Indication (GI) identifies agricultural, natural, or manufactured goods originating from a specific territory where a given quality, reputation, or characteristic is essentially attributable to its geographical origin. Unlike patents (which expire after 20 years and require novelty), GI registrations are collective community rights renewable indefinitely every 10 years. Examples relevant to Ayurveda and medicinal botanicals include Malabar Pepper, Navara Rice, Pokkali Rice, Kangra Tea, Kashmiri Saffron, and Kandhamal Haldi.",
+      "text_hi": "भौगोलिक संकेतक (GI) अधिनियम, 1999 किसी विशिष्ट क्षेत्र से उत्पन्न कृषि, प्राकृतिक या निर्मित वस्तुओं को सुरक्षा प्रदान करता है जिनकी विशिष्ट गुणवत्ता या प्रतिष्ठा उनके भौगोलिक उद्गम के कारण होती है। पेटेंट (20 वर्ष की अवधि) के विपरीत, GI एक सामूहिक सामुदायिक अधिकार है जिसे हर 10 वर्ष में अनिश्चित काल तक नवीनीकृत किया जा सकता है। उदाहरण: मालाबार काली मिर्च, नवारा चावल, कंधमाल हल्दी और कश्मीरी केसर।",
+      "keywords": ["geographical indication", "gi act", "1999", "collective right", "kandhamal haldi", "navara rice", "भौगोलिक संकेतक", "जीआई टैग", "सामूहिक अधिकार"],
+      "ayurvedic_relevance": "Offers renewable collective IP protection for regional medicinal herbs where patent protection is unavailable."
+    },
+    {
+      "clause_id": "trademarks_class5_ayurveda",
+      "section_ref": "Section 9, Section 11 & Nice Classification Class 5 / Class 3, Trade Marks Act, 1999",
+      "heading": "Brand Protection for Classical & Proprietary Ayurvedic Products",
+      "heading_hi": "ट्रेडमार्क अधिनियम 1999: आयुर्वेदिक ब्रांड नाम (Class 5 व Class 3) का पंजीकरण",
+      "text": "While classical Ayurvedic formulation names listed in First Schedule texts (such as 'Triphala Churna', 'Chyawanprash', or 'Ashwagandha') are generic/descriptive and cannot be monopolized exclusively as standalone trademarks under Section 9 of the Trade Marks Act, 1999, manufacturers can register distinctive brand names, house marks, logos, and coined combinations (e.g., '<Brand> Triphala' or distinctive proprietary marks) primarily under Nice Class 5 (medicinal/pharmaceutical/Ayurvedic preparations) and Class 3 (herbal cosmetics/personal care) or Class 30/32 (herbal teas/foods).",
+      "text_hi": "ट्रेडमार्क अधिनियम, 1999 की धारा 9 के तहत शास्त्रीय ग्रंथों के सामान्य नाम (जैसे 'त्रिफला चूर्ण', 'च्यवनप्राश' या 'अश्वगंधा') किसी एक कंपनी के एकाधिकार ट्रेडमार्क के रूप में पंजीकृत नहीं हो सकते। हालांकि निर्माता अपने विशिष्ट ब्रांड नाम, लोगो और मिश्रित चिह्नों को Nice Class 5 (आयुर्वेदिक औषधियां) तथा Class 3 (हर्बल सौंदर्य प्रसाधन) में पंजीकृत करा सकते हैं।",
+      "keywords": ["trademark", "class 5", "class 3", "generic name", "brand", "section 9", "triphala", "ट्रेडमार्क", "क्लास 5", "ब्रांड नाम"],
+      "ayurvedic_relevance": "Clarifies how Ayurveda companies build brand exclusivity without monopolizing classical Sanskrit formulation names."
+    }
+  ]
+}

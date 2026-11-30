@@ -1,0 +1,197 @@
+================================================================================
+IP-SAKTI SAHAYAK — PROJECT IDEA, REAL-WORLD PROBLEM, WORKING & IMPLEMENTATION
+================================================================================
+
+1. WHAT IS THE IDEA?
+--------------------
+IP-SAKTI Sahayak is a multilingual, source-cited, hallucination-controlled
+Retrieval-Augmented Generation (RAG) AI assistant built specifically for
+Intellectual Property (IP) protection and regulatory compliance in Ayurveda
+across Indian and international legal frameworks.
+
+Instead of letting a generic Large Language Model (LLM) answer legal and
+regulatory questions from unverified parametric memory—where AI models often
+invent statutory section numbers, mix up jurisdictions, or misstate compliance
+rules—IP-SAKTI Sahayak anchors every response strictly to curated, clause-level
+statutory and regulatory documents, tags every factual claim with clickable
+source citations ([SRC-1], [SRC-2], ...), and runs an automated post-generation
+grounding audit and abstention gate.
+
+The assistant also bridges India's multilingual reality by accepting questions
+in English, Hindi (Devanagari script), and Romanized Hindi / Hinglish, while
+understanding classical Ayurvedic and Sanskrit terminology (such as Haldi /
+Haridra, Ashwagandha, Vatsanabha, Churna, Panchakarma) and mapping them to
+exact legal concepts across regimes.
+
+
+2. WHAT REAL-WORLD PROBLEM DOES IT TACKLE (AND HOW)?
+----------------------------------------------------
+Ayurveda researchers, startups, traditional practitioners, Vaidyas, and
+exporters face a highly fragmented and high-stakes compliance landscape:
+
+  (a) Biopiracy vs. Patentability Confusion:
+      Innovators often do not know where classical knowledge ends and
+      patentable innovation begins. Under Section 3(p) of India's Patents Act,
+      1970, traditional knowledge is not patentable, yet novel synergistic
+      polyherbal formulations (overcoming Section 3(e)), enhanced-efficacy
+      derivatives (Section 3(d)), or novel extraction processes can qualify if
+      supported by experimental data and paired with mandatory source/origin
+      disclosure under Section 10(4)(d)(ii).
+
+  (b) Overlapping Regulatory Authorities:
+      A single Ayurvedic product may touch multiple authorities at once:
+        - CGPDTM / Indian Patent Office (Patents, Trademarks, GI tags)
+        - CSIR & Ministry of AYUSH (Traditional Knowledge Digital Library / TKDL)
+        - National Biodiversity Authority (NBA) & State Biodiversity Boards (SBB)
+          under the Biological Diversity Act, 2002 and 2023 Amendment (Form III
+          for IPR approval, ABS benefit sharing, AYUSH practitioner exemptions)
+        - State Licensing Authorities (SLA) & Ministry of AYUSH under the Drugs
+          and Cosmetics Act, 1940 & Rules 1945 (Classical Sec 3(a) vs. Patent &
+          Proprietary Sec 3(h), Rule 158(B) safety/efficacy, Schedule T GMP,
+          Rule 161 labelling, Schedule E(1) poisonous substance cautions)
+        - FSSAI (Ayurveda Aahara Regulations, 2022 — food vs. drug boundary)
+        - Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954
+        - Global frameworks for international filing & export (WIPO GRATK
+          Treaty 2024, Nagoya Protocol PIC/MAT/IRCC, WTO TRIPS Art. 27, US FDA
+          DSHEA / Botanical Drugs, and EU THMPD Directive 2004/24/EC)
+
+  (c) Language & Terminology Barriers:
+      Statutory texts are largely written in formal legal English, while many
+      Ayurveda practitioners, MSMEs, and regional innovators think and search
+      in Hindi, Hinglish, or Ayurvedic/Sanskrit terms.
+
+  (d) AI Hallucination Risk in Legal Guidance:
+      Fabricating a section number, form name, or penalty in IP/regulatory
+      counsel can cause patent opposition/revocation (e.g., under Sec 25/64)
+      or civil penalties under biodiversity/drug laws.
+
+How IP-SAKTI Sahayak Tackles This:
+  - Unifies all these regimes into one searchable, clause-indexed knowledge base.
+  - Translates/expands Hindi, Hinglish, and Ayurvedic terms into statutory terms
+    automatically before retrieval.
+  - Enforces strict evidence thresholds (Abstention Gate) and sentence-level
+    citation verification so unsupported claims are flagged or refused rather
+    than hallucinated.
+
+
+3. HOW THE MAIN PROJECT WORKS (END-TO-END FLOW)
+-----------------------------------------------
+When a user asks a question (via the web UI or REST API `POST /api/query`):
+
+  Step 1 — Multilingual Query Analysis:
+    - Detects script/language: English (`en`), Hindi Devanagari (`hi`), or
+      Hinglish (`hi-latn`), and resolves the output language (`en`, `hi`, or
+      `bilingual`).
+    - Normalizes legal shorthand (e.g., `sec 3p` -> `section 3(p)`,
+      `rule 158b` -> `rule 158(b)`).
+    - Expands Hindi, Hinglish, and Sanskrit/Ayurvedic terms using the domain
+      glossary (e.g., `हल्दी` -> `turmeric`, `curcuma longa`, `tkdl`,
+      `biopiracy`; `एनबीए` -> `nba`, `form iii`, `section 6`).
+    - Infers likely IP/regulatory regimes for targeted scoring.
+
+  Step 2 — Hybrid Multilingual Retrieval:
+    - Searches clause-level chunks using both Okapi BM25 and TF-IDF (word +
+      character n-grams) over bilingual fields, fused with Reciprocal Rank
+      Fusion (RRF) and exact section-number/keyword bonuses.
+    - Applies optional user filters for Jurisdiction (e.g., India,
+      International) and Regime (e.g., Patent Law, Biodiversity & ABS).
+
+  Step 3 — Abstention Gate (Pre-Generation Hallucination Control):
+    - Evaluates top retrieved relevance, BM25 score, and TF-IDF score against
+      grounding thresholds (`min_relevance`).
+    - If a query is out-of-domain (e.g., weather or cooking recipes) or lacks
+      verified corpus support, the system abstains immediately and explains
+      which regimes it covers instead of guessing.
+
+  Step 4 — Hybrid Grounded Answer Generation:
+    - Runs out-of-the-box with zero external API keys using a deterministic
+      local grounded synthesizer (`local-grounded`) that structures relevant
+      English/Hindi statutory excerpts with `[SRC-k]` citations.
+    - When `GEMINI_API_KEY` or `OPENAI_API_KEY` is configured in `.env`, it
+      calls Gemini or an OpenAI-compatible LLM with strict grounding prompts
+      (and automatically falls back to `local-grounded` if an API call fails).
+
+  Step 5 — Post-Generation Citation Verification & Audit:
+    - Strips any fabricated or out-of-range `[SRC-k]` citations.
+    - Splits the generated answer into claim sentences, checks that every
+      claim cites a retrieved source, measures lexical support overlap against
+      the cited chunk(s), and produces a transparent `GroundingReport`
+      (`hallucination_risk`: low/medium/high/abstained, `grounding_score`,
+      `citation_coverage`, `verified_claims`, and per-claim audit details).
+
+  Step 6 — Interactive Web Interface & Dynamic Corpus Expansion:
+    - Displays the formatted answer with clickable `[SRC-k]` pills that
+      highlight the corresponding statutory excerpt card in the right-hand
+      inspector, along with official reference links and Hindi summaries.
+    - Users can inspect the full corpus library (`GET /api/corpus`) and upload
+      new circulars, gazette notifications, or guidelines as text (`POST
+      /api/ingest`) or `.txt`/`.md`/`.json` files (`POST /api/ingest-file`),
+      which are chunked and immediately indexed into the live retriever.
+
+
+4. HOW WE IMPLEMENTED THE IDEA (TECHNICAL ARCHITECTURE & FILES)
+---------------------------------------------------------------
+Tech Stack:
+  - Backend: Python 3.14, FastAPI, Uvicorn, Pydantic, httpx, scikit-learn, NumPy
+  - Frontend: Vanilla HTML5, CSS3, and JavaScript (zero heavy build step,
+    Noto Sans + Noto Sans Devanagari typography, responsive 3-column layout)
+  - Testing: pytest + FastAPI TestClient
+
+Project File Structure (e:\CSE473):
+  1. Seeded Domain Corpus & Glossary (`data/corpus/`):
+     - `india_patents_act.json`
+     - `india_tkdl_guidelines.json`
+     - `india_biodiversity_nba.json`
+     - `india_ayush_drugs_cosmetics.json`
+     - `india_gi_and_trademarks.json`
+     - `international_wipo_trips_nagoya.json`
+     - `ayurveda_multilingual_glossary.json`
+     Each clause stores both English (`text`) and Hindi (`text_hi`) content,
+     `section_ref`, `jurisdiction`, `regime`, `authority`, `effective_year`,
+     `source_url`, `keywords`, and `ayurvedic_relevance`.
+
+  2. RAG Core (`app/rag/`):
+     - `multilingual.py`: `MultilingualProcessor`, `tokenize_multilingual()`
+       (Unicode-aware regex preserving Devanagari words and section tokens
+       like `3(p)`), `detect_language()`, `normalize_query()`, and glossary
+       expansion.
+     - `chunker.py`: `DocumentChunk`, `load_seeded_corpus()`, and
+       `chunk_custom_document()` (paragraph-aware overlapping chunker for
+       runtime ingestion).
+     - `retriever.py`: `BM25Index` (with English/Hindi stopword filtering and
+       saturating normalization) and `HybridRetriever` (word+char TF-IDF + BM25
+       + RRF + gated section/keyword boost).
+     - `grounder.py`: `should_abstain()`, `build_abstention_message()`, and
+       `verify_and_ground()` (sanitizes invalid `[SRC-k]` tags and audits
+       claim-level overlap).
+     - `generator.py`: `generate_local_grounded()`, `_call_gemini()`,
+       `_call_openai_compatible()`, and `generate_answer()`.
+     - `pipeline.py`: Thread-safe `SahayakRAGPipeline` orchestrating ingestion,
+       analysis, retrieval, abstention, generation, and verification.
+
+  3. API, Configuration & Schemas (`app/`):
+     - `config.py`: Loads `.env` settings (`SAHAYAK_LLM_PROVIDER`,
+       `GEMINI_API_KEY`, `OPENAI_API_KEY`, `SAHAYAK_TOP_K`,
+       `SAHAYAK_MIN_RELEVANCE`).
+     - `models.py`: Pydantic request/response contracts (`QueryRequest`,
+       `QueryResponse`, `CitationSource`, `GroundingReport`, `ClaimAudit`,
+       `CustomDocumentRequest`, `HealthResponse`, etc.).
+     - `main.py`: FastAPI server exposing UI + REST APIs (`/api/health`,
+       `/api/corpus`, `/api/query`, `/api/ingest`, `/api/ingest-file`).
+
+  4. Web UI (`app/static/`):
+     - `index.html`, `styles.css`, `app.js`: Includes EN/Hindi UI toggle,
+       language/jurisdiction/regime/provider controls, sample queries,
+       clickable `[SRC-k]` badges, grounding audit drawer, corpus modal, and
+       custom document upload modal.
+
+  5. Automated Verification (`tests/`):
+     - `tests/test_multilingual.py` (4 tests)
+     - `tests/test_retriever_and_grounder.py` (5 tests)
+     - `tests/test_api.py` (3 tests)
+     All 12 tests pass via `.\.venv\Scripts\python.exe -m pytest -v`.
+
+  6. Configuration & Docs:
+     - `.env.example`, `.gitignore`, `requirements.txt`, `README.md`
+
+================================================================================

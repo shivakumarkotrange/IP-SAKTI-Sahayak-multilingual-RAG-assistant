@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IP-SAKTI Sahayak — Project Representation &amp; Architecture Graphics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/showcase.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="nav-bar">
+    <div class="nav-brand">
+      <span class="nav-emblem">🌿</span>
+      <div>
+        <strong>IP-SAKTI Sahayak</strong>
+        <small>आयुर्वेद बौद्धिक संपदा एवं विनियामक सहायक</small>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#problem">Problem &amp; Idea</a>
+      <a href="#pipeline">Architecture SVG</a>
+      <a href="#analytics">Corpus &amp; Charts</a>
+      <a href="#live-demo">Live Simulator</a>
+      <a href="#implementation">Implementation</a>
+      <a href="/" class="nav-cta">Open Full Assistant →</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Custom SVG Illustration -->
+  <header class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="pill-tag">Multilingual · Source-Cited · Hallucination-Controlled RAG</div>
+        <h1>
+          Protecting <span>Ayurvedic Wisdom</span> Across Global IP &amp; Regulatory Regimes
+        </h1>
+        <p class="hero-desc">
+          <strong>IP-SAKTI Sahayak</strong> translates complex Indian and international statutes—from
+          <em>Section 3(p)</em> &amp; <em>TKDL</em> to <em>NBA Form III</em>, <em>AYUSH Rule 158(B)</em>,
+          and the <em>2024 WIPO GRATK Treaty</em>—into verified, citation-audited guidance in
+          <strong>English, हिन्दी, and Hinglish</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="/" class="btn-solid">Launch Interactive Assistant →</a>
+          <a href="#pipeline" class="btn-ghost">Explore System Diagram</a>
+        </div>
+        <div class="kpi-strip" id="kpiStrip">
+          <div class="kpi-card">
+            <span class="kpi-num" id="kpiDocs">—</span>
+            <span class="kpi-label">Legal Regimes Indexed</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num" id="kpiClauses">—</span>
+            <span class="kpi-label">Statutory Clauses</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num">3 Scripts</span>
+            <span class="kpi-label">EN · हिन्दी · Hinglish</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-num">12 / 12</span>
+            <span class="kpi-label">Pytest Suite Passing</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom Hero Vector Illustration -->
+      <div class="hero-graphic" aria-label="Ayurveda IP and Regulatory Knowledge Graph Illustration">
+        <svg viewBox="0 0 520 420" class="hero-svg" role="img">
+          <defs>
+            <linearGradient id="bgOrb" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1d5c42" stop-opacity="0.16" />
+              <stop offset="100%" stop-color="#c77b1e" stop-opacity="0.18" />
+            </linearGradient>
+            <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#1d5c42" />
+              <stop offset="100%" stop-color="#123d2b" />
+            </linearGradient>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e59a32" />
+              <stop offset="100%" stop-color="#b86b11" />
+            </linearGradient>
+            <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+              <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#143225" flood-opacity="0.14" />
+            </filter>
+          </defs>
+
+          <!-- Ambient concentric rings -->
+          <circle cx="260" cy="210" r="175" fill="url(#bgOrb)" />
+          <circle cx="260" cy="210" r="142" fill="none" stroke="#1d5c42" stroke-opacity="0.18" stroke-dasharray="6 6" stroke-width="1.5" />
+          <circle cx="260" cy="210" r="102" fill="none" stroke="#c77b1e" stroke-opacity="0.25" stroke-width="1.5" />
+
+          <!-- Connection lines to satellite regime nodes -->
+          <g stroke="#1d5c42" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 4">
+            <line x1="260" y1="210" x2="96" y2="88" />
+            <line x1="260" y1="210" x2="424" y2="88" />
+            <line x1="260" y1="210" x2="72" y2="225" />
+            <line x1="260" y1="210" x2="446" y2="225" />
+            <line x1="260" y1="210" x2="112" y2="345" />
+            <line x1="260" y1="210" x2="412" y2="345" />
+          </g>
+
+          <!-- Central Shield + Ayurveda Leaf Emblem -->
+          <g filter="url(#softShadow)">
+            <path d="M260 112 L338 142 V214 C338 266 303 302 260 322 C217 302 182 266 182 214 V142 Z"
+                  fill="url(#shieldGrad)" stroke="#e59a32" stroke-width="3" />
+            <!-- Inner golden botanical leaf -->
+            <path d="M260 150 C286 172 292 208 260 248 C228 208 234 172 260 150 Z"
+                  fill="url(#goldGrad)" opacity="0.95" />
+            <path d="M260 158 V256 M260 185 L278 172 M260 206 L242 193 M260 225 L276 213"
+                  stroke="#fff8eb" stroke-width="2.2" stroke-linecap="round" fill="none" />
+            <!-- Verified badge at bottom of shield -->
+            <rect x="210" y="264" width="100" height="24" rx="12" fill="#ffffff" />
+            <text x="260" y="280" text-anchor="middle" font-size="11" font-weight="700" fill="#1d5c42">
+              [SRC-1] VERIFIED
+            </text>
+          </g>
+
+          <!-- Satellite Regime Nodes -->
+          <g filter="url(#softShadow)">
+            <rect x="24" y="54" width="142" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="95" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d5c42">Patents Act 1970</text>
+            <text x="95" y="94" text-anchor="middle" font-size="10" fill="#5a6961">Sec 3(p), 3(e), 10(4)(d)(ii)</text>
+
+            <rect x="354" y="54" width="142" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="425" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d5c42">TKDL Prior Art</text>
+            <text x="425" y="94" text-anchor="middle" font-size="10" fill="#5a6961">CSIR · AYUSH · Defensive IP</text>
+
+            <rect x="10" y="196" width="136" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="78" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8f4f06">NBA &amp; ABS Rules</text>
+            <text x="78" y="236" text-anchor="middle" font-size="10" fill="#5a6961">BD Act 2002 / 2023 · Form III</text>
+
+            <rect x="372" y="196" width="138" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="441" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8f4f06">WIPO &amp; Nagoya</text>
+            <text x="441" y="236" text-anchor="middle" font-size="10" fill="#5a6961">GRATK 2024 · TRIPS · Export</text>
+
+            <rect x="38" y="320" width="150" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="113" y="342" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d5c42">AYUSH &amp; FSSAI</text>
+            <text x="113" y="360" text-anchor="middle" font-size="10" fill="#5a6961">Rule 158(B) · GMP · Aahara</text>
+
+            <rect x="334" y="320" width="152" height="52" rx="12" fill="#ffffff" stroke="#d9d2c2" />
+            <text x="410" y="342" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d5c42">EN · हिन्दी · Hinglish</text>
+            <text x="410" y="360" text-anchor="middle" font-size="10" fill="#5a6961">Cross-Lingual RAG Audit</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Section 1: Real-World Problem & Solution -->
+    <section id="problem" class="section">
+      <div class="section-head">
+        <span class="eyebrow">01 · The Problem &amp; Core Idea</span>
+        <h2>Why Ayurveda Needs Hallucination-Controlled, Multilingual IP Guidance</h2>
+        <p>
+          Ayurvedic startups, Vaidyas, researchers, and exporters must navigate overlapping Indian and global
+          statutes—where a single legal mistake can trigger patent revocation, NBA penalties, or export rejection.
+        </p>
+      </div>
+
+      <div class="problem-grid">
+        <article class="feature-card">
+          <div class="icon-box">
+            <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 4L30 10V18C30 25 25 30 18 33C11 30 6 25 6 18V10L18 4Z"/>
+              <path d="M13 18L16.5 21.5L23.5 14.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Biopiracy vs. Patentability</h3>
+          <p class="problem-text"><strong>Problem:</strong> Innovators struggle to distinguish unpatentable classical remedies (Sec 3(p)) from patentable synergistic formulations (Sec 3(e)) or isolated derivatives (Sec 3(d)).</p>
+          <p class="solution-text"><strong>Sahayak Fix:</strong> Retrieves exact Patents Act &amp; IPO Guidelines clauses alongside TKDL prior-art rules.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box accent">
+            <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="18" r="12"/>
+              <path d="M6 18H30M18 6C22 10 22 26 18 30M18 6C14 10 14 26 18 30"/>
+            </svg>
+          </div>
+          <h3>Fragmented Multi-Agency Maze</h3>
+          <p class="problem-text"><strong>Problem:</strong> One product spans CGPDTM (Patents/GI), NBA/SBB (Biodiversity Act 2002/2023), AYUSH/SLA (Rule 158(B), GMP), FSSAI (Ayurveda Aahara), and WIPO/FDA/EU rules.</p>
+          <p class="solution-text"><strong>Sahayak Fix:</strong> Cross-regime retrieval with jurisdiction &amp; regime filters plus live custom circular ingestion.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box">
+            <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="6" width="16" height="12" rx="3"/>
+              <rect x="16" y="18" width="16" height="12" rx="3"/>
+              <path d="M12 18V22H16M24 18V14H20" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Language &amp; Sanskrit Barrier</h3>
+          <p class="problem-text"><strong>Problem:</strong> Legal texts use formal English, while practitioners search in Hindi (देवनागरी), Hinglish, or Ayurvedic terms like <em>हल्दी</em>, <em>अश्वगंधा</em>, or <em>वत्सनाभ</em>.</p>
+          <p class="solution-text"><strong>Sahayak Fix:</strong> Unicode tokenizer + bilingual glossary automatically expands regional/classical terms into statutory tokens.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box danger">
+            <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 5L32 29H4L18 5Z" stroke-linejoin="round"/>
+              <path d="M18 15V21M18 25H18.01" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>LLM Legal Hallucinations</h3>
+          <p class="problem-text"><strong>Problem:</strong> Standard chatbots fabricate section numbers, forms, or rules when unsure—causing compliance failures.</p>
+          <p class="solution-text"><strong>Sahayak Fix:</strong> Pre-generation Abstention Gate + post-generation sentence-level citation verifier strips fake tags &amp; flags unsupported claims.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive 6-Stage RAG Pipeline Architecture SVG -->
+    <section id="pipeline" class="section">
+      <div class="section-head">
+        <span class="eyebrow">02 · How the Main Project Works</span>
+        <h2>Interactive 6-Stage Hallucination-Controlled RAG Architecture</h2>
+        <p>Click any stage in the system diagram below to inspect its exact algorithm, file module, and safeguard logic.</p>
+      </div>
+
+      <div class="diagram-card">
+        <svg viewBox="0 0 1040 270" class="pipeline-svg" role="img" aria-label="6-stage RAG architecture diagram">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d5c42" />
+            </marker>
+            <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+            </marker>
+          </defs>
+
+          <!-- Connector arrows -->
+          <g stroke="#1d5c42" stroke-width="2.2" fill="none">
+            <line x1="168" y1="88" x2="198" y2="88" marker-end="url(#arrow)" />
+            <line x1="364" y1="88" x2="394" y2="88" marker-end="url(#arrow)" />
+            <line x1="560" y1="88" x2="590" y2="88" marker-end="url(#arrow)" />
+            <line x1="756" y1="88" x2="786" y2="88" marker-end="url(#arrow)" />
+          </g>
+          <!-- Branch down from Abstention Gate -->
+          <path d="M477 140 V192" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5 4" fill="none" marker-end="url(#arrowWarn)" />
+          <!-- Output to UI -->
+          <path d="M870 140 V192" stroke="#1d5c42" stroke-width="2.2" fill="none" marker-end="url(#arrow)" />
+
+          <!-- Stage 1 -->
+          <g class="stage-node active" data-stage="1" tabindex="0">
+            <rect x="12" y="36" width="156" height="104" rx="14" />
+            <text x="90" y="62" class="st-num">STAGE 1</text>
+            <text x="90" y="84" class="st-title">Multilingual NLP</text>
+            <text x="90" y="103" class="st-sub">EN / हिन्दी / Hinglish</text>
+            <text x="90" y="121" class="st-sub">Glossary Expansion</text>
+          </g>
+
+          <!-- Stage 2 -->
+          <g class="stage-node" data-stage="2" tabindex="0">
+            <rect x="204" y="36" width="160" height="104" rx="14" />
+            <text x="284" y="62" class="st-num">STAGE 2</text>
+            <text x="284" y="84" class="st-title">Hybrid Retriever</text>
+            <text x="284" y="103" class="st-sub">BM25 + TF-IDF (w/c)</text>
+            <text x="284" y="121" class="st-sub">RRF + Regime Filter</text>
+          </g>
+
+          <!-- Stage 3 -->
+          <g class="stage-node" data-stage="3" tabindex="0">
+            <rect x="400" y="36" width="160" height="104" rx="14" />
+            <text x="480" y="62" class="st-num">STAGE 3</text>
+            <text x="480" y="84" class="st-title">Abstention Gate</text>
+            <text x="480" y="103" class="st-sub">Relevance &amp; BM25</text>
+            <text x="480" y="121" class="st-sub">Threshold Guardrail</text>
+          </g>
+
+          <!-- Stage 4 -->
+          <g class="stage-node" data-stage="4" tabindex="0">
+            <rect x="596" y="36" width="160" height="104" rx="14" />
+            <text x="676" y="62" class="st-num">STAGE 4</text>
+            <text x="676" y="84" class="st-title">Hybrid Generator</text>
+            <text x="676" y="103" class="st-sub">Local Grounded Mode</text>
+            <text x="676" y="121" class="st-sub">or Gemini / OpenAI</text>
+          </g>
+
+          <!-- Stage 5 -->
+          <g class="stage-node" data-stage="5" tabindex="0">
+            <rect x="792" y="36" width="166" height="104" rx="14" />
+            <text x="875" y="62" class="st-num">STAGE 5</text>
+            <text x="875" y="84" class="st-title">Citation Verifier</text>
+            <text x="875" y="103" class="st-sub">Strip Fake [SRC-k]</text>
+            <text x="875" y="121" class="st-sub">Claim Support Audit</text>
+          </g>
+
+          <!-- Abstention Refusal Box -->
+          <g class="stage-node warn-node" data-stage="3" tabindex="0">
+            <rect x="350" y="198" width="260" height="58" rx="12" />
+            <text x="480" y="222" class="st-title">Safe Out-of-Domain Abstention</text>
+            <text x="480" y="241" class="st-sub">Zero guessing · Transparent coverage notice</text>
+          </g>
+
+          <!-- Stage 6 Output Box -->
+          <g class="stage-node" data-stage="6" tabindex="0">
+            <rect x="720" y="198" width="300" height="58" rx="12" />
+            <text x="870" y="222" class="st-title">STAGE 6 · Source-Cited UI Response</text>
+            <text x="870" y="241" class="st-sub">Clickable [SRC-k] + Grounding Risk Meter</text>
+          </g>
+        </svg>
+
+        <div class="stage-detail" id="stageDetailBox">
+          <!-- Populated dynamically by showcase.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Data Graphics & Corpus Analytics -->
+    <section id="analytics" class="section">
+      <div class="section-head">
+        <span class="eyebrow">03 · Knowledge Base &amp; Scoring Graphics</span>
+        <h2>Live Corpus Coverage &amp; Grounding Scoring Model</h2>
+        <p>Charts below are dynamically populated from the live FastAPI endpoint <code>/api/corpus</code>.</p>
+      </div>
+
+      <div class="charts-row">
+        <!-- Donut Chart: Clauses by Regime -->
+        <div class="chart-card">
+          <h3>Indexed Statutory Clauses by Regime</h3>
+          <div class="donut-layout">
+            <svg id="regimeDonutSvg" viewBox="0 0 220 220" width="210" height="210" role="img" aria-label="Clauses by Regime Donut Chart"></svg>
+            <ul id="regimeLegend" class="chart-legend"></ul>
+          </div>
+        </div>
+
+        <!-- Bar Chart: Hybrid Scoring & Grounding Weights -->
+        <div class="chart-card">
+          <h3>Hybrid Retrieval &amp; Grounding Audit Weights</h3>
+          <p class="chart-caption">How retrieval relevance and hallucination-control scores are computed mathematically:</p>
+          <div class="weight-bars">
+            <div class="bar-group-title">Hybrid Retrieval Signal (`retriever.py`)</div>
+            <div class="bar-row"><span>Word + Char TF-IDF Cosine</span><div class="bar-track"><div class="bar-fill g1" style="width:45%">45%</div></div></div>
+            <div class="bar-row"><span>Saturating Okapi BM25</span><div class="bar-track"><div class="bar-fill g2" style="width:40%">40%</div></div></div>
+            <div class="bar-row"><span>Reciprocal Rank Fusion (RRF)</span><div class="bar-track"><div class="bar-fill g3" style="width:15%">15%</div></div></div>
+            <div class="bar-row"><span>Gated Exact Section/Keyword Bonus</span><div class="bar-track"><div class="bar-fill g4" style="width:35%">+up to 0.35</div></div></div>
+
+            <div class="bar-group-title" style="margin-top:14px;">Citation Grounding Score (`grounder.py`)</div>
+            <div class="bar-row"><span>Verified Supported Claims Ratio</span><div class="bar-track"><div class="bar-fill a1" style="width:55%">55%</div></div></div>
+            <div class="bar-row"><span>Explicit [SRC-k] Citation Coverage</span><div class="bar-track"><div class="bar-fill a2" style="width:25%">25%</div></div></div>
+            <div class="bar-row"><span>Claim-to-Excerpt Lexical Overlap</span><div class="bar-track"><div class="bar-fill a3" style="width:20%">20%</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Regime Matrix -->
+      <div class="matrix-card">
+        <h3>Cross-Regime Regulatory Matrix Covered by Sahayak</h3>
+        <div id="corpusMatrix" class="matrix-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Live Interactive Simulator -->
+    <section id="live-demo" class="section">
+      <div class="section-head">
+        <span class="eyebrow">04 · Live Pipeline Verification</span>
+        <h2>Test Multilingual Retrieval &amp; Hallucination Guardrail Live</h2>
+        <p>Click a preset query below to run the real FastAPI RAG pipeline and watch the Grounding Gauge &amp; Citations update live.</p>
+      </div>
+
+      <div class="sim-card">
+        <div class="sim-buttons">
+          <button class="sim-btn" data-q="Can I patent a polyherbal Ayurvedic formulation under Section 3(p) and Section 3(e)?">
+            🇮🇳 English: Patent Sec 3(p) vs 3(e)
+          </button>
+          <button class="sim-btn" data-q="आयुर्वेदिक आविष्कार पर पेटेंट के लिए NBA धारा 6 और स्रोत प्रकटीकरण की क्या शर्तें हैं?">
+            हिन्दी: NBA धारा 6 व प्रकटीकरण
+          </button>
+          <button class="sim-btn" data-q="Ayurvedic proprietary medicine licensing ke liye Rule 158(B) aur Schedule T GMP kya hai?">
+            Hinglish: Rule 158(B) &amp; GMP
+          </button>
+          <button class="sim-btn" data-q="How does the 2024 WIPO GRATK Treaty align with Nagoya Protocol ABS rules?">
+            🌍 Global: WIPO GRATK &amp; Nagoya
+          </button>
+          <button class="sim-btn warn" data-q="What is the recipe for Margherita pizza and tomorrow weather in Delhi?">
+            🛡️ Out-of-Domain Abstention Test
+          </button>
+        </div>
+
+        <div id="simOutput" class="sim-output">
+          <div class="sim-placeholder">Select any test scenario above to execute <code>POST /api/query</code> live.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Implementation Blueprint -->
+    <section id="implementation" class="section">
+      <div class="section-head">
+        <span class="eyebrow">05 · How We Implemented It</span>
+        <h2>Codebase Blueprint &amp; Engineering Highlights</h2>
+      </div>
+
+      <div class="blueprint-grid">
+        <div class="bp-card">
+          <h4><code>data/corpus/*.json</code></h4>
+          <p>6 bilingual statutory/regulatory JSON knowledge files + 1 multilingual Ayurveda-IP glossary (`ayurveda_multilingual_glossary.json`).</p>
+        </div>
+        <div class="bp-card">
+          <h4><code>app/rag/multilingual.py</code></h4>
+          <p>Devanagari/Hinglish/English detection, regex preservation of legal section tokens (`3(p)`, `158(B)`), and cross-lingual query expansion.</p>
+        </div>
+        <div class="bp-card">
+          <h4><code>app/rag/retriever.py</code></h4>
+          <p>Unicode-aware `BM25Index`, dual word+char `TfidfVectorizer`, RRF fusion, and jurisdiction/regime filtering with zero external DB dependency.</p>
+        </div>
+        <div class="bp-card">
+          <h4><code>app/rag/grounder.py</code></h4>
+          <p>Two-stage hallucination shield: pre-generation abstention gate + post-generation citation sanitization and claim-level overlap scoring.</p>
+        </div>
+        <div class="bp-card">
+          <h4><code>app/rag/generator.py</code></h4>
+          <p>Zero-API deterministic grounded synthesizer (`local-grounded`) with seamless upgrade to Gemini or OpenAI-compatible APIs + auto-fallback.</p>
+        </div>
+        <div class="bp-card">
+          <h4><code>app/main.py</code> &amp; <code>tests/</code></h4>
+          <p>FastAPI REST backend (`/api/query`, `/api/ingest`, `/api/ingest-file`, `/api/corpus`, `/api/health`) verified by 12/12 passing `pytest` tests.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>IP-SAKTI Sahayak · Multilingual, Source-Cited Ayurveda IP &amp; Regulatory RAG Assistant</div>
+    <div><a href="/">Interactive Assistant</a> · <a href="/docs" target="_blank" rel="noopener noreferrer">FastAPI Swagger Docs</a></div>
+  </footer>
+
+  <script src="/static/showcase.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "doc_id": "india_tkdl_guidelines",
+  "title": "Traditional Knowledge Digital Library (TKDL) — Defensive Protection & Prior Art Framework",
+  "title_hi": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी (TKDL) — रक्षात्मक संरक्षण एवं पूर्व-कला (Prior Art) ढांचा",
+  "jurisdiction": "India (with International Patent Office Access Agreements)",
+  "regime": "Traditional Knowledge Protection",
+  "authority": "Council of Scientific and Industrial Research (CSIR) & Ministry of AYUSH",
+  "effective_year": "2001 (Expanded Access Agreements ongoing)",
+  "source_url": "https://www.tkdl.res.in/",
+  "clauses": [
+    {
+      "clause_id": "tkdl_overview",
+      "section_ref": "TKDL Mandate & Structure",
+      "heading": "Codification of Ayurveda, Unani, Siddha, and Sowa-Rigpa Texts",
+      "heading_hi": "TKDL संरचना: आयुर्वेद, यूनानी, सिद्ध और सोवा-रिग्पा ग्रंथों का संहिताकरण",
+      "text": "The Traditional Knowledge Digital Library (TKDL), established in 2001 as a collaboration between CSIR and the Ministry of AYUSH, translates and digitizes codified traditional medicine knowledge from Sanskrit, Hindi, Arabic, Persian, Urdu, and Tamil texts—including Charaka Samhita, Sushruta Samhita, Ashtanga Hridaya, Bhavaprakasha, and the Ayurvedic Formulary of India—into structured patent-searchable formats in five international languages (English, German, French, Japanese, and Spanish) using Traditional Knowledge Resource Classification (TKRC) mapped to International Patent Classification (IPC).",
+      "text_hi": "पारंपरिक ज्ञान डिजिटल लाइब्रेरी (TKDL) की स्थापना 2001 में CSIR और आयुष मंत्रालय के सहयोग से की गई थी। यह चरक संहिता, सुश्रुत संहिता, अष्टांग हृदय और भावप्रकाश जैसे शास्त्रीय ग्रंथों के संहिताबद्ध ज्ञान को पारंपरिक ज्ञान संसाधन वर्गीकरण (TKRC) और अंतर्राष्ट्रीय पेटेंट वर्गीकरण (IPC) के माध्यम से अंग्रेजी, जर्मन, फ्रेंच, जापानी और स्पेनिश में पेटेंट-खोज योग्य प्रारूप में प्रस्तुत करती है।",
+      "keywords": ["tkdl", "csir", "ayush", "charaka samhita", "sushruta samhita", "tkrc", "ipc", "prior art", "codified", "टीकेडीएल", "पारंपरिक ज्ञान डिजिटल लाइब्रेरी", "चरक संहिता", "पूर्व कला"],
+      "ayurvedic_relevance": "Serves as the primary prior-art database preventing wrongful patents on classical Ayurvedic formulations worldwide."
+    },
+    {
+      "clause_id": "tkdl_access_biopiracy",
+      "section_ref": "TKDL International Access & Biopiracy Prevention",
+      "heading": "Pre-Grant Prior Art Screening & Defensive vs Positive Protection",
+      "heading_hi": "अंतर्राष्ट्रीय पेटेंट कार्यालयों तक पहुंच और जैव-चोरी (Biopiracy) की रोकथाम",
+      "text": "CSIR maintains TKDL Access Agreements (under strict non-disclosure terms) with major patent offices including the European Patent Office (EPO), USPTO, JPO, UKIPO, German Patent Office, CIPO, and IP Australia, enabling examiners to cite Ayurvedic formulations as prior art during patent examination. Landmark prior-art challenges such as the revocation of the US turmeric wound-healing patent (US5401504) and the EPO neem fungicidal patent (EP0436257) demonstrated the need for TKDL. Crucially, TKDL provides defensive protection (blocking invalid third-party patents), whereas positive protection (affirmative ownership or commercial exclusivity) requires separate IP instruments or benefit-sharing regimes.",
+      "text_hi": "CSIR ने EPO, USPTO, JPO, UKIPO और IP Australia सहित प्रमुख अंतर्राष्ट्रीय पेटेंट कार्यालयों के साथ TKDL एक्सेस समझौते किए हैं, जिससे परीक्षक पेटेंट जांच के दौरान आयुर्वेदिक योगों को पूर्व-कला (prior art) के रूप में उद्धृत कर सकें। हल्दी और नीम से जुड़े पेटेंटों के निरस्तीकरण के बाद यह व्यवस्था सशक्त हुई। महत्वपूर्ण यह है कि TKDL केवल रक्षात्मक संरक्षण (defensive protection) प्रदान करता है, सकारात्मक स्वामित्व अधिकार नहीं।",
+      "keywords": ["biopiracy", "epo", "uspto", "turmeric", "neem", "defensive protection", "positive protection", "access agreement", "जैव चोरी", "रक्षात्मक संरक्षण", "हल्दी पेटेंट", "नीम पेटेंट"],
+      "ayurvedic_relevance": "Clarifies why listing a formula in TKDL blocks competitors from patenting it, but does not grant the user a monopoly right."
+    }
+  ]
+}

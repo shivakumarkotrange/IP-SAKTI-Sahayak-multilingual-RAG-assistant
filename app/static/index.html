@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IP-SAKTI Sahayak — Ayurveda IP & Regulatory RAG Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-logo" aria-hidden="true">🌿</div>
+        <div>
+          <h1 class="brand-title">IP-SAKTI Sahayak</h1>
+          <p class="brand-subtitle" data-i18n="subtitle">
+            Multilingual, Source-Cited Ayurveda IP &amp; Regulatory Guidance Assistant
+          </p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div id="healthPill" class="status-pill" title="Backend & Corpus Status">
+          <span class="dot"></span>
+          <span id="healthText">Loading index...</span>
+        </div>
+        <a href="/showcase" class="btn btn-outline" style="text-decoration:none;">
+          📊 Project Graphics
+        </a>
+        <button id="uiLangToggle" class="btn btn-outline" type="button" title="Toggle UI Language">
+          EN / हिन्दी
+        </button>
+        <button id="openCorpusBtn" class="btn btn-outline" type="button" data-i18n="corpusBtn">
+          Corpus Library
+        </button>
+        <button id="openIngestBtn" class="btn btn-primary" type="button" data-i18n="addDocBtn">
+          + Add Document
+        </button>
+      </div>
+    </header>
+
+    <!-- Main 3-column Layout -->
+    <div class="workspace">
+      <!-- Left Controls & Sample Queries -->
+      <aside class="sidebar">
+        <section class="panel-card">
+          <h2 class="panel-heading" data-i18n="controlsHeading">Query &amp; Guardrail Controls</h2>
+
+          <label class="field-label" for="langSelect" data-i18n="respLangLabel">Response Language</label>
+          <select id="langSelect" class="select-input">
+            <option value="auto">Auto-detect (EN / हिन्दी / Hinglish)</option>
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Devanagari)</option>
+            <option value="bilingual">Bilingual (EN + हिन्दी)</option>
+          </select>
+
+          <label class="field-label" for="jurisdictionSelect" data-i18n="jurisdictionLabel">Jurisdiction</label>
+          <select id="jurisdictionSelect" class="select-input">
+            <option value="">All Jurisdictions</option>
+          </select>
+
+          <label class="field-label" for="regimeSelect" data-i18n="regimeLabel">IP / Regulatory Regime</label>
+          <select id="regimeSelect" class="select-input">
+            <option value="">All Regimes</option>
+          </select>
+
+          <label class="field-label" for="providerSelect" data-i18n="providerLabel">Generation Mode</label>
+          <select id="providerSelect" class="select-input">
+            <option value="auto">Auto (Configured Key or Local)</option>
+            <option value="local">Local Grounded (Zero-API Extractive)</option>
+            <option value="gemini">Gemini API (if key set)</option>
+            <option value="openai">OpenAI-Compatible API (if key set)</option>
+          </select>
+
+          <label class="toggle-row">
+            <input type="checkbox" id="strictGroundingToggle" checked />
+            <span data-i18n="strictLabel">Strict Abstention Gate &amp; Citation Audit</span>
+          </label>
+        </section>
+
+        <section class="panel-card">
+          <h2 class="panel-heading" data-i18n="samplesHeading">Sample Queries</h2>
+          <div class="sample-list">
+            <button class="sample-btn" data-query="Can I patent a polyherbal Ayurvedic formulation under Section 3(p) and Section 3(e) of the Indian Patents Act?" data-lang="auto">
+              🇮🇳 Polyherbal patentability: Sec 3(p) vs 3(e)
+            </button>
+            <button class="sample-btn" data-query="आयुर्वेदिक औषधि पर पेटेंट के लिए NBA (Section 6) और स्रोत प्रकटीकरण की क्या शर्तें हैं?" data-lang="auto">
+              हिन्दी: NBA धारा 6 और स्रोत प्रकटीकरण
+            </button>
+            <button class="sample-btn" data-query="Ayurvedic classical vs proprietary medicine licensing ke liye Rule 158(B) aur Schedule T GMP kya hai?" data-lang="auto">
+              Hinglish: Classical vs Proprietary &amp; Rule 158(B)
+            </button>
+            <button class="sample-btn" data-query="How does TKDL protect Haldi and Neem from biopiracy, and how does the 2024 WIPO GRATK Treaty align with it?" data-lang="auto">
+              🌍 TKDL &amp; WIPO GRATK Treaty (2024)
+            </button>
+            <button class="sample-btn" data-query="What is the difference between FSSAI Ayurveda Aahara Regulations 2022 and an Ayurvedic drug license under Rule 161?" data-lang="auto">
+              ⚖️ FSSAI Ayurveda Aahara vs Drug License
+            </button>
+            <button class="sample-btn sample-btn-warn" data-query="What is the weather forecast in Mumbai and how do I bake a chocolate cake?" data-lang="auto">
+              🛡️ Test Abstention Gate (Out-of-Domain)
+            </button>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Center Chat / Guidance Area -->
+      <main class="chat-pane">
+        <div id="chatMessages" class="chat-messages">
+          <div class="welcome-card">
+            <div class="welcome-badge">Zero-Hallucination Grounded RAG · EN / हिन्दी / Hinglish</div>
+            <h2 data-i18n="welcomeTitle">Ask any question on Ayurveda Intellectual Property &amp; Regulatory Compliance</h2>
+            <p data-i18n="welcomeBody">
+              Every answer is retrieved from verified statutory and regulatory clauses, tagged with clickable
+              <code>[SRC-k]</code> citations, and audited sentence-by-sentence against source excerpts. If evidence is
+              insufficient, Sahayak explicitly abstains instead of guessing.
+            </p>
+            <div class="regime-chips">
+              <span>Indian Patents Act Sec 3(p)/3(e)/3(d)</span>
+              <span>TKDL Prior Art</span>
+              <span>Biodiversity Act 2002/2023 &amp; NBA</span>
+              <span>Drugs &amp; Cosmetics Act / Rule 158(B) / GMP</span>
+              <span>FSSAI Ayurveda Aahara</span>
+              <span>WIPO GRATK 2024 &amp; Nagoya</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="queryForm" class="query-composer">
+          <textarea
+            id="queryInput"
+            rows="2"
+            placeholder="Ask in English, हिन्दी (देवनागरी), or Hinglish... e.g., What are the NBA Form III and Section 10(4)(d)(ii) rules for an Ayurvedic herbal patent?"
+            required
+          ></textarea>
+          <div class="composer-footer">
+            <span class="composer-hint" data-i18n="composerHint">
+              Supports cross-lingual Ayurveda &amp; IP terms (e.g., हल्दी, अश्वगंधा, धारा 3(p), Form III)
+            </span>
+            <button id="submitBtn" class="btn btn-primary" type="submit" data-i18n="askBtn">
+              Ask Sahayak →
+            </button>
+          </div>
+        </form>
+      </main>
+
+      <!-- Right Source Citations & Grounding Inspector -->
+      <aside class="inspector-pane">
+        <div class="inspector-header">
+          <h2 class="panel-heading" data-i18n="sourcesHeading">Cited Sources &amp; Audit</h2>
+          <span id="citationCountBadge" class="count-badge">0 sources</span>
+        </div>
+        <div id="inspectorContent" class="inspector-content">
+          <div class="empty-inspector" data-i18n="emptyInspector">
+            Run a query to inspect retrieved statutory clauses, multilingual query expansions, and sentence-level grounding scores.
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Corpus Library Modal -->
+  <div id="corpusModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="corpusModal"></div>
+    <div class="modal-dialog modal-wide">
+      <div class="modal-header">
+        <h3 data-i18n="corpusModalTitle">Indexed Statutory &amp; Regulatory Corpus</h3>
+        <button class="modal-close" data-close="corpusModal" type="button">✕</button>
+      </div>
+      <div id="corpusList" class="modal-body corpus-grid"></div>
+    </div>
+  </div>
+
+  <!-- Add Custom Document Modal -->
+  <div id="ingestModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="ingestModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 data-i18n="ingestModalTitle">Add Custom Regulatory Notice or Guideline</h3>
+        <button class="modal-close" data-close="ingestModal" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="tab-row">
+          <button type="button" class="tab-btn active" data-tab="pasteTab">Paste Text</button>
+          <button type="button" class="tab-btn" data-tab="fileTab">Upload File (.txt/.md/.json)</button>
+        </div>
+
+        <form id="ingestTextForm" class="ingest-form">
+          <label class="field-label">Document Title *</label>
+          <input type="text" id="docTitle" class="text-input" placeholder="e.g., AYUSH Gazette Notification 2025" required />
+          <div class="two-col">
+            <div>
+              <label class="field-label">Jurisdiction</label>
+              <input type="text" id="docJurisdiction" class="text-input" value="India" />
+            </div>
+            <div>
+              <label class="field-label">Regime</label>
+              <input type="text" id="docRegime" class="text-input" value="AYUSH Regulatory Circular" />
+            </div>
+          </div>
+          <div class="two-col">
+            <div>
+              <label class="field-label">Authority</label>
+              <input type="text" id="docAuthority" class="text-input" value="Ministry of AYUSH" />
+            </div>
+            <div>
+              <label class="field-label">Section / Circular Ref</label>
+              <input type="text" id="docSection" class="text-input" value="Circular Clause 1" />
+            </div>
+          </div>
+          <label class="field-label">Regulatory / Statutory Content *</label>
+          <textarea id="docContent" class="text-input" rows="5" placeholder="Paste full regulatory clause or guideline text (min 20 characters)..." required></textarea>
+          <button type="submit" class="btn btn-primary full-width">Index into RAG Knowledge Base</button>
+        </form>
+
+        <form id="ingestFileForm" class="ingest-form hidden">
+          <label class="field-label">Select File (.txt, .md, .json) *</label>
+          <input type="file" id="docFile" accept=".txt,.md,.json" class="text-input" required />
+          <label class="field-label">Custom Title (optional)</label>
+          <input type="text" id="fileTitle" class="text-input" placeholder="Auto-detected from filename if blank" />
+          <div class="two-col">
+            <div>
+              <label class="field-label">Jurisdiction</label>
+              <input type="text" id="fileJurisdiction" class="text-input" value="India" />
+            </div>
+            <div>
+              <label class="field-label">Regime</label>
+              <input type="text" id="fileRegime" class="text-input" value="Custom Regulatory Document" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Upload &amp; Index File</button>
+        </form>
+
+        <div id="ingestStatus" class="ingest-status hidden"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

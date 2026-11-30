@@ -1,0 +1,52 @@
+{
+  "doc_id": "international_wipo_trips_nagoya",
+  "title": "International Regimes: WIPO GRATK Treaty (2024), Nagoya Protocol (ABS), WTO TRIPS & Export Pathways",
+  "title_hi": "अंतर्राष्ट्रीय ढांचे: WIPO GRATK संधि (2024), नागोया प्रोटोकॉल (ABS), TRIPS एवं निर्यात मार्ग",
+  "jurisdiction": "International (WIPO / CBD / WTO / Export)",
+  "regime": "International IP & Access-Benefit Sharing",
+  "authority": "WIPO, Convention on Biological Diversity (CBD), WTO, WHO, US FDA / EMA",
+  "effective_year": "1995 (TRIPS) / 2014 (Nagoya) / 2024 (WIPO GRATK Treaty)",
+  "source_url": "https://www.wipo.int/tk/en/",
+  "clauses": [
+    {
+      "clause_id": "wipo_gratk_2024",
+      "section_ref": "WIPO Treaty on IP, Genetic Resources and Associated Traditional Knowledge (2024), Articles 3–5",
+      "heading": "International Patent Disclosure Requirement for Genetic Resources & Associated TK",
+      "heading_hi": "WIPO GRATK संधि (2024), अनुच्छेद 3–5: आनुवंशिक संसाधनों एवं पारंपरिक ज्ञान का अंतर्राष्ट्रीय प्रकटीकरण",
+      "text": "Adopted in May 2024 at WIPO, the Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge (GRATK Treaty) establishes a landmark international patent disclosure requirement. Under Article 3, where a claimed invention in a patent application is based on genetic resources, contracting parties must require applicants to disclose the country of origin (or source if unknown). Where the claimed invention is based on traditional knowledge associated with genetic resources, applicants must disclose the Indigenous Peoples or local community that provided the TK (or the source). Under Article 5, contracting parties must provide effective administrative/legal sanctions for failure to disclose, while ensuring patents are not revoked solely for inadvertent failure to disclose unless fraudulent intent is involved.",
+      "text_hi": "मई 2024 में WIPO में अपनाई गई GRATK संधि (आनुवंशिक संसाधनों और संबद्ध पारंपरिक ज्ञान पर संधि) एक ऐतिहासिक अंतर्राष्ट्रीय प्रकटीकरण नियम स्थापित करती है। अनुच्छेद 3 के अनुसार, यदि कोई पेटेंट आविष्कार आनुवंशिक संसाधनों या संबद्ध पारंपरिक ज्ञान पर आधारित है, तो आवेदक को उद्गम देश या ज्ञान प्रदान करने वाले स्थानीय/स्वदेशी समुदाय (या स्रोत) का खुलासा करना होगा। अनुच्छेद 5 के तहत धोखाधड़ी के इरादे के बिना हुई अनजाने चूक पर केवल इसी आधार पर पेटेंट रद्द नहीं किया जाएगा।",
+      "keywords": ["wipo", "gratk treaty", "2024", "disclosure requirement", "genetic resources", "traditional knowledge", "article 3", "article 5", "डब्ल्यूआईपीओ", "संधि", "आनुवंशिक संसाधन", "प्रकटीकरण"],
+      "ayurvedic_relevance": "Aligns global patent systems with India's Section 10(4)(d)(ii) disclosure approach to curb international biopiracy."
+    },
+    {
+      "clause_id": "nagoya_protocol_abs",
+      "section_ref": "Nagoya Protocol on Access and Benefit-Sharing (CBD, 2010 / in force 2014)",
+      "heading": "Prior Informed Consent (PIC), Mutually Agreed Terms (MAT) & IRCC",
+      "heading_hi": "नागोया प्रोटोकॉल (ABS): पूर्व सूचित सहमति (PIC), पारस्परिक सहमत शर्तें (MAT) और IRCC",
+      "text": "The Nagoya Protocol under the Convention on Biological Diversity (CBD) requires cross-border users of genetic resources and associated traditional knowledge (aTK) to obtain Prior Informed Consent (PIC) from the provider country/communities and establish Mutually Agreed Terms (MAT) for fair and equitable benefit-sharing. Compliance is tracked via the ABS Clearing-House and Internationally Recognized Certificates of Compliance (IRCC). India is a Party to the Nagoya Protocol and implements it domestically through the Biological Diversity Act, 2002 (as amended in 2023) and NBA approvals.",
+      "text_hi": "जैव विविधता अभिसमय (CBD) के अंतर्गत नागोया प्रोटोकॉल के अनुसार सीमा-पार आनुवंशिक संसाधनों और संबद्ध पारंपरिक ज्ञान के उपयोगकर्ताओं को प्रदाता देश से पूर्व सूचित सहमति (PIC) प्राप्त करनी होती है तथा न्यायसंगत लाभ-साझाकरण के लिए पारस्परिक सहमत शर्तें (MAT) तय करनी होती हैं। भारत नागोया प्रोटोकॉल का पक्षकार है और जैव विविधता अधिनियम व NBA के माध्यम से इसे लागू करता है।",
+      "keywords": ["nagoya protocol", "cbd", "pic", "mat", "ircc", "abs", "prior informed consent", "नागोया प्रोटोकॉल", "पूर्व सूचित सहमति", "लाभ साझाकरण"],
+      "ayurvedic_relevance": "Governs international research collaborations and export of Indian Ayurvedic genetic resources/TK."
+    },
+    {
+      "clause_id": "trips_art_27",
+      "section_ref": "WTO TRIPS Agreement, Articles 27.1, 27.3(b) & 22–24",
+      "heading": "Patentability Criteria, Plant/Animal Exclusions & Geographical Indications",
+      "heading_hi": "WTO TRIPS समझौता, अनुच्छेद 27 व 22–24: पेटेंट मानदंड और भौगोलिक संकेतक",
+      "text": "Under Article 27.1 of the WTO TRIPS Agreement, patents must be available for inventions that are new, involve an inventive step, and are capable of industrial application. Under Article 27.3(b), WTO members may exclude from patentability plants and animals (other than micro-organisms) and essentially biological processes, provided they protect plant varieties by patents or an effective sui generis system (which India implements via the PPV&FR Act, 2001). Articles 22–24 establish international protection for Geographical Indications.",
+      "text_hi": "WTO के TRIPS समझौते के अनुच्छेद 27.1 के अंतर्गत नवीनता, आविष्कारी कदम और औद्योगिक उपयोगिता वाले आविष्कारों के लिए पेटेंट उपलब्ध होना चाहिए। अनुच्छेद 27.3(b) सदस्य देशों को पौधों, जंतुओं और मूलतः जैविक प्रक्रियाओं को पेटेंट से बाहर रखने की अनुमति देता है (भारत में इसे पौधा किस्म और कृषक अधिकार संरक्षण अधिनियम, 2001 द्वारा लागू किया गया है)। अनुच्छेद 22–24 भौगोलिक संकेतकों की सुरक्षा करते हैं।",
+      "keywords": ["trips", "wto", "article 27", "sui generis", "ppvfr", "patentability", "ट्रिप्स", "डब्ल्यूटीओ", "अनुच्छेद 27"],
+      "ayurvedic_relevance": "Explains the international WTO baseline within which India's Section 3(j)/3(p) and GI/PPV&FR laws operate."
+    },
+    {
+      "clause_id": "export_us_eu_overview",
+      "section_ref": "Global Export Bridges: US FDA DSHEA/Botanicals & EU THMPD (Directive 2004/24/EC)",
+      "heading": "Exporting Ayurvedic Formulations to the US and European Union",
+      "heading_hi": "निर्यात दिशानिर्देश: अमेरिका (US FDA / DSHEA) और यूरोपीय संघ (EU THMPD) में आयुर्वेदिक उत्पाद",
+      "text": "When exporting Indian Ayurvedic products, Indian AYUSH licensing alone does not confer marketing authorization abroad. In the United States, herbal products are typically marketed either as Dietary Supplements under DSHEA (1994) (no disease-cure claims allowed; only structure/function claims with FDA disclaimer and cGMP under 21 CFR Part 111) or as FDA Botanical Drugs (requiring IND and NDA clinical trials). In the European Union, Traditional Herbal Medicinal Products (THMPD, Directive 2004/24/EC) require documented 30 years of medicinal use including at least 15 years within the EU, plus EU GMP and heavy-metal/contaminant safety dossiers—making many Ayurvedic products enter the EU instead as food supplements under EFSA rules without medicinal claims.",
+      "text_hi": "आयुर्वेदिक उत्पादों के निर्यात के लिए केवल भारत का आयुष लाइसेंस पर्याप्त नहीं है। अमेरिका में इन्हें सामान्यतः DSHEA (1994) के तहत आहार पूरक (Dietary Supplement) के रूप में बेचा जाता है (रोग-निवारण के दावे वर्जित, 21 CFR Part 111 cGMP आवश्यक) अथवा FDA बॉटनिकल ड्रग (IND/NDA क्लिनिकल ट्रायल सहित) के रूप में। यूरोपीय संघ में THMPD (निर्देश 2004/24/EC) के तहत पारंपरिक हर्बल औषधि पंजीकरण के लिए 30 वर्ष के पारंपरिक उपयोग (जिसमें कम से कम 15 वर्ष EU में हों) का प्रमाण आवश्यक है।",
+      "keywords": ["export", "us fda", "dshea", "eu thmpd", "botanical drug", "dietary supplement", "heavy metals", "निर्यात", "अमेरिका", "यूरोपीय संघ", "एफडीए"],
+      "ayurvedic_relevance": "Essential international regulatory bridge for Ayurveda exporters navigating Indian vs US/EU requirements."
+    }
+  ]
+}

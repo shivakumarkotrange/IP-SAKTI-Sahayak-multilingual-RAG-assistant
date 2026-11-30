@@ -1,0 +1,72 @@
+{
+  "doc_id": "india_patents_act_1970",
+  "title": "The Patents Act, 1970 (India) — Traditional Knowledge & Biological Material Provisions",
+  "title_hi": "पेटेंट अधिनियम, 1970 (भारत) — पारंपरिक ज्ञान एवं जैविक सामग्री संबंधी प्रावधान",
+  "jurisdiction": "India",
+  "regime": "Patent Law",
+  "authority": "Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM), DPIIT",
+  "effective_year": "1970 (Amended 2002, 2005)",
+  "source_url": "https://ipindia.gov.in/writereaddata/Portal/IPOAct/1_113_1_The_Patents_Act_1970_-_Updated_till_23_June_2017.pdf",
+  "clauses": [
+    {
+      "clause_id": "sec_3p",
+      "section_ref": "Section 3(p)",
+      "heading": "Non-patentability of Traditional Knowledge",
+      "heading_hi": "धारा 3(p): पारंपरिक ज्ञान की अपेटेंटनीयता",
+      "text": "Under Section 3(p) of the Patents Act, 1970, an invention which in effect is traditional knowledge or which is an aggregation or duplication of known properties of traditionally known component or components is not an invention and cannot be patented in India. Classical Ayurvedic formulations, known therapeutic uses of herbs such as Haldi (turmeric), Neem, Ashwagandha, or Tulsi recorded in classical texts are excluded under Section 3(p).",
+      "text_hi": "पेटेंट अधिनियम, 1970 की धारा 3(p) के अंतर्गत कोई ऐसा आविष्कार जो वास्तव में पारंपरिक ज्ञान है, या जो पारंपरिक रूप से ज्ञात घटकों के ज्ञात गुणों का केवल संकलन या दोहराव है, भारत में पेटेंट योग्य नहीं है। चरक संहिता या अन्य शास्त्रीय आयुर्वेदिक ग्रंथों में वर्णित हल्दी, नीम, अश्वगंधा या तुलसी के ज्ञात औषधीय उपयोगों पर सीधे पेटेंट नहीं मिल सकता।",
+      "keywords": ["section 3(p)", "traditional knowledge", "non-patentable", "aggregation", "duplication", "ayurveda", "patent", "धारा 3(p)", "पारंपरिक ज्ञान", "पेटेंट", "आयुर्वेद", "हल्दी", "नीम", "अश्वगंधा"],
+      "ayurvedic_relevance": "Primary statutory bar against patenting existing Ayurvedic formulations or known herbal remedies."
+    },
+    {
+      "clause_id": "sec_3e",
+      "section_ref": "Section 3(e)",
+      "heading": "Mere Admixture vs Synergistic Polyherbal Formulations",
+      "heading_hi": "धारा 3(e): केवल मिश्रण बनाम सहक्रियात्मक (सिनर्जिस्टिक) हर्बल फॉर्मूलेशन",
+      "text": "Section 3(e) bars patenting a substance obtained by a mere admixture resulting only in the aggregation of the properties of the components thereof or a process for producing such substance. For a polyherbal Ayurvedic formulation to overcome Section 3(e), the applicant must submit experimental comparative data demonstrating unexpected synergy—where the combined formulation achieves therapeutic efficacy significantly greater than the additive effect of individual herbs.",
+      "text_hi": "धारा 3(e) के अनुसार केवल घटकों के गुणों के सामान्य योग से प्राप्त किसी मिश्रण या उसे बनाने की प्रक्रिया को पेटेंट नहीं किया जा सकता। किसी बहु-हर्बल आयुर्वेदिक फॉर्मूलेशन के लिए धारा 3(e) से उबरने हेतु आवेदक को प्रयोगात्मक तुलनात्मक डेटा प्रस्तुत करना होता है, जो यह सिद्ध करे कि संयुक्त फॉर्मूलेशन में अप्रत्याशित सहक्रियात्मक (synergistic) प्रभाव है जो अलग-अलग जड़ी-बूटियों के योग से अधिक प्रभावी है।",
+      "keywords": ["section 3(e)", "mere admixture", "synergy", "synergistic", "polyherbal", "formulation", "efficacy data", "धारा 3(e)", "मिश्रण", "सहक्रियात्मक", "फॉर्मूलेशन", "प्रभावशीलता"],
+      "ayurvedic_relevance": "Critical threshold for patenting novel polyherbal compositions and proprietary Ayurvedic combinations."
+    },
+    {
+      "clause_id": "sec_3d",
+      "section_ref": "Section 3(d)",
+      "heading": "New Form or Derivative of Known Substance & Efficacy Requirement",
+      "heading_hi": "धारा 3(d): ज्ञात पदार्थ का नया रूप और बढ़ी हुई प्रभावशीलता",
+      "text": "Section 3(d) excludes the mere discovery of a new form of a known substance which does not result in the enhancement of the known efficacy of that substance, or the mere discovery of any new property or new use for a known substance. If an applicant isolates or modifies a known phytochemical from an Ayurvedic plant (such as curcuminoids or withanolides), patentability requires proving significantly enhanced therapeutic efficacy over the known substance or traditional extract.",
+      "text_hi": "धारा 3(d) किसी ज्ञात पदार्थ के ऐसे नए रूप की खोज को पेटेंट से बाहर रखती है जिससे उसकी ज्ञात प्रभावशीलता में वृद्धि न हो, तथा ज्ञात पदार्थ के किसी नए गुण या नए उपयोग की केवल खोज को भी अपेटेंटनीय मानती है। यदि कोई आवेदक आयुर्वेदिक पौधे से किसी ज्ञात पादप-रसायन (जैसे करक्यूमिन या विथेनोलाइड) को पृथक या रूपांतरित करता है, तो पेटेंट के लिए ज्ञात अर्क की तुलना में उल्लेखनीय रूप से बढ़ी हुई चिकित्सीय प्रभावशीलता सिद्ध करना आवश्यक है।",
+      "keywords": ["section 3(d)", "efficacy", "phytochemical", "new use", "derivative", "extract", "धारा 3(d)", "प्रभावशीलता", "अर्क", "नया उपयोग"],
+      "ayurvedic_relevance": "Applies to standardized extracts, isolated bioactives, salts/esters, and repurposed herbal compounds."
+    },
+    {
+      "clause_id": "sec_3j_3i",
+      "section_ref": "Section 3(j) & Section 3(i)",
+      "heading": "Plants, Biological Processes, and Methods of Medical Treatment",
+      "heading_hi": "धारा 3(j) एवं 3(i): पौधे, जैविक प्रक्रियाएं और चिकित्सा पद्धतियां",
+      "text": "Section 3(j) excludes plants and animals in whole or any part thereof other than microorganisms, including seeds, varieties, and essentially biological processes for production or propagation of plants and animals. Section 3(i) bars any process for the medicinal, surgical, curative, prophylactic, diagnostic, or therapeutic treatment of human beings or animals. Thus, raw medicinal plant parts, traditional cultivation methods, and Ayurvedic Panchakarma or clinical treatment regimens themselves are non-patentable, whereas novel apparatus, extraction processes, or novel compositions meeting Sections 3(e)/3(p) may be claimed.",
+      "text_hi": "धारा 3(j) सूक्ष्मजीवों को छोड़कर संपूर्ण पौधों, जंतुओं या उनके किसी भी भाग (जैसे बीज, किस्में) तथा पौधों के उत्पादन की मूलतः जैविक प्रक्रियाओं को पेटेंट से बाहर रखती है। धारा 3(i) मनुष्यों या पशुओं के औषधीय, शल्य, रोगनिवारक, रोगनिरोधी, नैदानिक या चिकित्सीय उपचार की किसी भी प्रक्रिया को अपेटेंटनीय बनाती है। अतः कच्चे औषधीय पौधे के भाग या पंचकर्म जैसी उपचार विधियां पेटेंट योग्य नहीं हैं।",
+      "keywords": ["section 3(j)", "section 3(i)", "plant part", "method of treatment", "panchakarma", "seeds", "धारा 3(j)", "धारा 3(i)", "पौधे", "उपचार विधि", "पंचकर्म"],
+      "ayurvedic_relevance": "Separates unpatentable raw herbs and clinical therapies from patentable extraction technology or novel compositions."
+    },
+    {
+      "clause_id": "sec_10_4_d_ii_disclosure",
+      "section_ref": "Section 10(4)(d)(ii), Section 25 & Section 64",
+      "heading": "Mandatory Disclosure of Source & Geographical Origin of Biological Material",
+      "heading_hi": "धारा 10(4)(d)(ii), 25 एवं 64: जैविक सामग्री के स्रोत व भौगोलिक उद्गम का अनिवार्य प्रकटीकरण",
+      "text": "Under Section 10(4)(d)(ii) of the Patents Act, 1970, if an invention uses biological material mentioned in the specification, the applicant must disclose the source and geographical origin of that biological material in the patent specification (and submit NBA permission where applicable under the Biological Diversity Act). Under Sections 25(1)(j), 25(2)(j), and 64(1)(p), non-disclosure or wrongful mention of the source or geographical origin of biological material used for the invention is a statutory ground for pre-grant opposition, post-grant opposition, and revocation of the patent.",
+      "text_hi": "पेटेंट अधिनियम की धारा 10(4)(d)(ii) के तहत यदि किसी आविष्कार में जैविक सामग्री का उपयोग किया गया है, तो आवेदक को पेटेंट विवरण में उस जैविक सामग्री के स्रोत और भौगोलिक उद्गम का अनिवार्य रूप से खुलासा करना होगा। धारा 25(1)(j), 25(2)(j) और 64(1)(p) के अनुसार स्रोत या भौगोलिक उद्गम का खुलासा न करना या गलत जानकारी देना पेटेंट विरोध (opposition) और निरस्तीकरण (revocation) का वैधानिक आधार है।",
+      "keywords": ["section 10(4)(d)(ii)", "source", "geographical origin", "biological material", "opposition", "revocation", "section 25", "section 64", "धारा 10", "भौगोलिक उद्गम", "जैविक सामग्री", "निरस्तीकरण"],
+      "ayurvedic_relevance": "Every patent filing involving Indian medicinal herbs must truthfully declare geographic origin and comply with NBA clearance."
+    },
+    {
+      "clause_id": "ipo_tk_guidelines",
+      "section_ref": "IPO Guidelines for Examination of Traditional Knowledge & Biotechnology Applications",
+      "heading": "Examination Standards for Herbal & Ayurvedic Patent Applications",
+      "heading_hi": "आयुर्वेदिक एवं पारंपरिक ज्ञान आधारित पेटेंट आवेदनों के परीक्षण दिशानिर्देश",
+      "text": "The Indian Patent Office (IPO) Guidelines on Traditional Knowledge and Biotechnology clarify six guiding principles: (1) If the claimed subject matter is already in TKDL or classical texts, it lacks novelty and/or inventive step and fails Section 3(p). (2) A mere change in dosage form (e.g., converting a classical Churna into a tablet or capsule using routine excipients) is not inventive unless unexpected technical advantage is proven. (3) Novel extraction methods, purification processes yielding unexpected purity/stability, or novel delivery systems (e.g., targeted nano-carriers) can be patentable if non-obvious and compliant with Sections 3(d), 3(e), and 10(4)(d)(ii).",
+      "text_hi": "भारतीय पेटेंट कार्यालय (IPO) के पारंपरिक ज्ञान एवं जैव प्रौद्योगिकी परीक्षण दिशानिर्देश स्पष्ट करते हैं कि: (1) यदि दावा किया गया विषय TKDL या शास्त्रीय ग्रंथों में पहले से मौजूद है, तो उसमें नवीनता की कमी होती है और धारा 3(p) लागू होती है। (2) केवल खुराक के रूप में बदलाव (जैसे पारंपरिक चूर्ण को सामान्य टैबलेट या कैप्सूल में बदलना) आविष्कारी नहीं माना जाता जब तक अप्रत्याशित तकनीकी लाभ सिद्ध न हो। (3) नवीन निष्कर्षण विधियां या नवीन दवा वितरण प्रणालियां पेटेंट योग्य हो सकती हैं।",
+      "keywords": ["patent office guidelines", "dosage form", "churna", "tablet", "extraction process", "novelty", "inventive step", "tkdl", "परीक्षण दिशानिर्देश", "चूर्ण", "निष्कर्षण विधि"],
+      "ayurvedic_relevance": "Practical roadmap for Ayurveda startups and researchers on what can and cannot be patented."
+    }
+  ]
+}
