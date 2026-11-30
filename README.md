@@ -60,3 +60,15 @@ docker run --rm -p 8000:8000 ip-sakti-sahayak
 For a Docker-compatible hosting provider, configure the service to build from this repository's Dockerfile and use its assigned `PORT` (if applicable). Add optional LLM API keys as environment variables in the provider dashboard; do not commit `.env` or secrets. The app works without external keys using local grounded generation.
 
 Custom documents added through the ingestion API are held in memory and are not persisted across restarts or shared between replicas. Use a single replica unless persistent/shared document storage is added.
+
+## Deploy with Vercel
+
+The project includes Vercel configuration for its FastAPI entrypoint. From the project root, authenticate with the Vercel CLI and deploy:
+
+```powershell
+vercel login
+vercel link
+vercel --prod
+```
+
+Set optional LLM API keys in the Vercel project’s Environment Variables settings. Custom documents ingested at runtime are not persistent in Vercel Functions.
